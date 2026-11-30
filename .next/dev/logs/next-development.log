@@ -1,14 +1,254 @@
-[00:00:36.145] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
-[00:00:42.940] Server  LOG      ✓ Ready in 25.7s
-[00:00:46.415] Server  LOG      ○ Compiling / ...
-[00:01:17.355] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:01:18.244] Browser WARN    Image with src "https://7l3slzqzrwbxftjs.public.blob.vercel-storage.com/Jul%2011%2C%202026%2C%2009_26_00%20PM-gspzg005H8KbOuaAiqLsByjO2MRlLE.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:01:18.244] Browser WARN    Image with src "http://localhost:3000/placeholder.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:01:18.356] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:01:18.356] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:01:18.356] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
-[00:01:38.642] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/literature-club color: rgb(120, 120, 120) color: inherit {"dp":"/literature-club","o":"http://localhost:3000/literature-club","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
-[00:01:56.368] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/#contact color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#contact","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
-[00:02:04.742] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/books color: rgb(120, 120, 120) color: inherit {"dp":"/books","o":"http://localhost:3000/books","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
-[00:02:10.583] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/#contact color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#contact","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
-[00:02:36.093] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/literature-club color: rgb(120, 120, 120) color: inherit {"dp":"/literature-club","o":"http://localhost:3000/literature-club","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:00:10.416] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:11.385] Server  LOG      ✓ Ready in 8.7s
+[00:12:42.548] Server  LOG      ○ Compiling / ...
+[00:13:22.776] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:28.008] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:13:28.008] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:13:28.008] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:15:04.339] Browser WARN    Image with src "http://localhost:3000/placeholder.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:18:04.707] Server  LOG      ○ Compiling /literature-club ...
+[00:18:32.107] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/literature-club color: rgb(120, 120, 120) color: inherit {"dp":"/literature-club","o":"http://localhost:3000/literature-club","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:27:02.323] Server  LOG      ✓ Compiled in 1761ms
+[00:27:02.971] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./lib/translations.ts changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:27:06.242] Server  LOG      ✓ Compiled in 1273ms
+[00:27:06.249] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./lib/translations.ts changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:27:11.676] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:27:13.809] Server  LOG      ✓ Compiled in 605ms
+[00:27:14.610] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/literatur..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <script>
+                      <script>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="hi" className="inter_b299..." suppressHydrationWarning={true}>
+                          <body
+                            className="font-sans antialiased"
+-                           data-new-gr-c-s-check-loaded="14.1351.0"
+-                           data-gr-ext-installed=""
+                          >
+                  ...
+
+[00:27:15.008] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./lib/translations.ts changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:27:17.465] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:27:20.006] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/literatur..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <script>
+                      <script>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="hi" className="inter_b299..." suppressHydrationWarning={true}>
+                          <body
+                            className="font-sans antialiased"
+-                           data-new-gr-c-s-check-loaded="14.1351.0"
+-                           data-gr-ext-installed=""
+                          >
+                  ...
+
+[00:27:20.006] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:27:20.006] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/literature-club","route":"/literature-club"}
+[00:27:20.006] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/literature-club color: rgb(120, 120, 120) color: inherit {"dp":"/literature-club","o":"http://localhost:3000/literature-club","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:27:30.970] Server  LOG      ✓ Compiled in 887ms
+[00:38:52.961] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:38:53.782] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:38:53.782] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/literature-club","route":"/literature-club"}
+[00:38:53.782] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/literature-club color: rgb(120, 120, 120) color: inherit {"dp":"/literature-club","o":"http://localhost:3000/literature-club","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:41:00.867] Server  LOG      ✓ Compiled in 5.1s
+[00:42:20.741] Server  LOG      ✓ Compiled in 59.2s
+[00:42:32.748] Server  LOG      ○ Compiling /api/translate ...
+[00:46:13.323] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:46:15.473] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/literatur..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <script>
+                      <script>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="hi" className="inter_b299..." suppressHydrationWarning={true}>
+                          <body
+                            className="font-sans antialiased"
+-                           data-new-gr-c-s-check-loaded="14.1351.0"
+-                           data-gr-ext-installed=""
+                          >
+                  ...
+
+[00:46:15.473] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:46:15.473] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/literature-club","route":"/literature-club"}
+[00:46:15.473] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/literature-club color: rgb(120, 120, 120) color: inherit {"dp":"/literature-club","o":"http://localhost:3000/literature-club","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:57:00.723] Server  LOG      ✓ Compiled in 1662ms
+[00:57:03.294] Server  LOG      ✓ Compiled in 1987ms
+[00:57:04.319] Browser ERROR   uncaughtError: ReferenceError: LanguageSelector is not defined
+[00:57:04.355] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:57:05.105] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/literature-club color: rgb(120, 120, 120) color: inherit {"dp":"/literature-club","o":"http://localhost:3000/literature-club","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:57:10.906] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:57:12.882] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/literatur..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <script>
+                      <script>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="hi" className="inter_b299..." suppressHydrationWarning={true}>
+                          <body
+                            className="font-sans antialiased"
+-                           data-new-gr-c-s-check-loaded="14.1351.0"
+-                           data-gr-ext-installed=""
+                          >
+                  ...
+
+[00:57:13.986] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:57:13.986] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/literature-club","route":"/literature-club"}
+[00:57:13.986] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/literature-club color: rgb(120, 120, 120) color: inherit {"dp":"/literature-club","o":"http://localhost:3000/literature-club","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:58:23.960] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:58:25.184] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/literatur..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <script>
+                      <script>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="hi" className="inter_b299..." suppressHydrationWarning={true}>
+                          <body
+                            className="font-sans antialiased"
+-                           data-new-gr-c-s-check-loaded="14.1351.0"
+-                           data-gr-ext-installed=""
+                          >
+                  ...
+
+[00:58:26.097] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:58:26.097] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/literature-club","route":"/literature-club"}
+[00:58:26.097] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/literature-club color: rgb(120, 120, 120) color: inherit {"dp":"/literature-club","o":"http://localhost:3000/literature-club","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:58:59.201] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:58:59.484] Browser WARN    Image with src "http://localhost:3000/placeholder.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:59:06.887] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/literature-club color: rgb(120, 120, 120) color: inherit {"dp":"/literature-club","o":"http://localhost:3000/literature-club","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view

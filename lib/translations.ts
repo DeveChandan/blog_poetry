@@ -25,6 +25,14 @@ const rawTranslations = {
         account: "Account",
         quotes: "Quotes",
         gallery: "Gallery",
+        literatureClub: "Literature Club",
+        quarterlyMagazine: "Quarterly Magazine",
+        clubTaglineLine1: "Every voice gets a stage,",
+        clubTaglineLine2: "every creation gets recognition.",
+        clubCategories: "Poetry • Stories • Ghazal • Thoughts • And More",
+        magazineTaglineLine1: "A quarterly magazine of",
+        magazineTaglineLine2: "selected contemporary creations",
+        readLatestIssue: "Read Latest Issue →",
 
         // Navigation descriptions
         poems_description: "Explore a vast collection of heartfelt and soul-stirring poetry.",
@@ -134,6 +142,14 @@ const rawTranslations = {
         account: "खाता",
         quotes: "कोट्स",
         gallery: "गैलरी",
+        literatureClub: "लिटरेचर क्लब",
+        quarterlyMagazine: "त्रैमासिक पत्रिका",
+        clubTaglineLine1: "हर आवाज़ को मंच,",
+        clubTaglineLine2: "हर रचना को पहचान।",
+        clubCategories: "कविता • कहानी • ग़ज़ल • विचार • और भी बहुत कुछ",
+        magazineTaglineLine1: "समकालीन रचनाकारों की",
+        magazineTaglineLine2: "चयनित रचनाओं की त्रैमासिक पत्रिका",
+        readLatestIssue: "नवीनतम अंक पढ़ें →",
         MoreVideos:"अधिक वीडियो",
 
         // Navigation descriptions
@@ -243,6 +259,14 @@ const rawTranslations = {
         account: "اکاؤنٹ",
         quotes: "اقتباسات",
         gallery: "گیلری",
+        literatureClub: "لٹریچر کلب",
+        quarterlyMagazine: "سہ ماہی میگزین",
+        clubTaglineLine1: "ہر آواز کو اسٹیج،",
+        clubTaglineLine2: "ہر تخلیق کو پہچان۔",
+        clubCategories: "نظم • کہانی • غزل • خیالات • اور بہت کچھ",
+        magazineTaglineLine1: "معاصر تخلیق کاروں کی",
+        magazineTaglineLine2: "منتخب تخلیقات کا سہ ماہی میگزین",
+        readLatestIssue: "تازہ ترین شمارہ پڑھیں ←",
 
         // Navigation descriptions
         poems_description: "دل کو چھونے والی اور روح پرور شاعری کا وسیع ذخیرہ دریافت کریں۔",
@@ -350,6 +374,14 @@ const rawTranslations = {
         account: "অ্যাকাউন্ট",
         quotes: "উদ্ধৃতি",
         gallery: "গ্যালারি",
+        literatureClub: "লিটারেচার ক্লাব",
+        quarterlyMagazine: "ত্রৈমাসিক পত্রিকা",
+        clubTaglineLine1: "প্রতিটি কণ্ঠের জন্য মঞ্চ,",
+        clubTaglineLine2: "প্রতিটি সৃষ্টির জন্য স্বীকৃতি।",
+        clubCategories: "কবিতা • গল্প • গজল • ভাবনা • এবং আরও অনেক কিছু",
+        magazineTaglineLine1: "সমসাময়িক লেখকদের",
+        magazineTaglineLine2: "নির্বাচিত রচনার ত্রৈমাসিক পত্রিকা",
+        readLatestIssue: "সর্বশেষ সংখ্যা পড়ুন →",
 
         // Navigation descriptions
         poems_description: "হৃদয়স্পর্শী এবং আত্মার শিহরণ জাগানো কবিতার বিশাল সংগ্রহ অন্বেষণ করুন।",
@@ -457,6 +489,14 @@ const rawTranslations = {
         account: "Cuenta",
         quotes: "Frases",
         gallery: "Galería",
+        literatureClub: "Club de Literatura",
+        quarterlyMagazine: "Revista Trimestral",
+        clubTaglineLine1: "Un escenario para cada voz,",
+        clubTaglineLine2: "reconocimiento para cada creación.",
+        clubCategories: "Poesía • Cuentos • Ghazal • Reflexiones • Y más",
+        magazineTaglineLine1: "Una revista trimestral de",
+        magazineTaglineLine2: "creaciones contemporáneas seleccionadas",
+        readLatestIssue: "Leer Último Número →",
 
         // Navigation descriptions
         poems_description: "Explora una vasta colección de poesía sincera y conmovedora.",

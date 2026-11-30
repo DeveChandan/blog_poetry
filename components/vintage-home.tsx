@@ -228,7 +228,7 @@ const FeaturedClubMagazineTabs = memo(function FeaturedClubMagazineTabs({ t }: {
                   RSUNKAHI
                 </span>
                 <span className="text-xl sm:text-2xl lg:text-[28px] font-serif text-transparent bg-clip-text bg-gradient-to-r from-amber-100 via-amber-200 to-amber-400 font-medium leading-tight">
-                  Literature Club
+                  {t("literatureClub")}
                 </span>
                 {/* Gold Flourish */}
                 <svg viewBox="0 0 160 14" className="w-28 sm:w-36 h-2.5 mt-1 text-[#d4af37]" fill="none">
@@ -245,11 +245,11 @@ const FeaturedClubMagazineTabs = memo(function FeaturedClubMagazineTabs({ t }: {
             {/* Right: Hindi Tagline & Categories */}
             <div className="flex flex-col text-center sm:text-left justify-center flex-grow">
               <p className="font-serif sm:font-sans font-bold text-base sm:text-lg lg:text-[19px] text-[#fff7ed] leading-snug tracking-wide">
-                हर आवाज़ को मंच,<br />
-                हर रचना को पहचान।
+                {t("clubTaglineLine1")}<br />
+                {t("clubTaglineLine2")}
               </p>
               <p className="text-[11px] sm:text-xs lg:text-sm text-amber-200/80 mt-2 font-medium tracking-wide">
-                कविता • कहानी • ग़ज़ल • विचार • और भी बहुत कुछ
+                {t("clubCategories")}
               </p>
             </div>
           </div>
@@ -274,7 +274,7 @@ const FeaturedClubMagazineTabs = memo(function FeaturedClubMagazineTabs({ t }: {
                 RSUNKAHI
               </span>
               <span className="text-xl sm:text-2xl lg:text-[27px] font-serif text-[#2b160a] font-normal leading-tight">
-                Quarterly Magazine
+                {t("quarterlyMagazine")}
               </span>
               {/* Gold Flourish */}
               <svg viewBox="0 0 160 14" className="w-28 sm:w-36 h-2.5 mt-1 text-[#c5a059]" fill="none">
@@ -290,12 +290,12 @@ const FeaturedClubMagazineTabs = memo(function FeaturedClubMagazineTabs({ t }: {
             {/* Middle: Hindi Tagline & Action Button */}
             <div className="flex flex-col text-center sm:text-left justify-center flex-grow">
               <p className="font-serif sm:font-sans font-bold text-sm sm:text-base lg:text-[17px] text-[#2c180e] leading-snug">
-                समकालीन रचनाकारों की<br />
-                चयनित रचनाओं की त्रैमासिक पत्रिका
+                {t("magazineTaglineLine1")}<br />
+                {t("magazineTaglineLine2")}
               </p>
               <div>
                 <span className="inline-flex items-center justify-center gap-1.5 mt-3 px-4 py-1.5 rounded-full bg-gradient-to-r from-[#d97706] to-[#b45309] text-white font-sans text-xs sm:text-sm font-bold shadow-md group-hover:from-[#b45309] group-hover:to-[#92400e] transition-all">
-                  नवीनतम अंक पढ़ें →
+                  {t("readLatestIssue")}
                 </span>
               </div>
             </div>
