@@ -28,6 +28,21 @@ export interface ClubOfferingData {
   pageLabel?: LocalizedString
 }
 
+/**
+ * Current registration drive. `formUrl` is the default Google Form; the
+ * "Online Registration Form" URL in admin settings overrides it. The QR image
+ * encodes `formUrl` only, so it is hidden when a different URL is in use.
+ */
+export const CLUB_REGISTRATION = {
+  formUrl:
+    "https://docs.google.com/forms/d/e/1FAIpQLSdL9hMZBcnK3Z0FhBqXRTxPj69TafiEgPSbaeuq0sm39_KNKw/viewform",
+  qrImage: "/literature-club-register-qr.svg",
+  cohortYear: 2027,
+  /** Last day to register (end of day, IST). */
+  deadline: "2026-12-15T23:59:59+05:30",
+  deadlineLabel: { en: "15 December 2026", hi: "15 दिसंबर 2026" } as LocalizedString,
+}
+
 export const CLUB_OFFERINGS: ClubOfferingData[] = [
   {
     id: "monthly-stage",

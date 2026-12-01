@@ -28,8 +28,10 @@ import {
 import { useLanguage } from "@/lib/language-context"
 import { TranslatedText } from "@/components/translated-text"
 import { BilingualText } from "@/components/bilingual-text"
+import LiteratureClubRegistration from "@/components/literature-club-registration"
 import {
   CLUB_OFFERINGS,
+  CLUB_REGISTRATION,
   type LocalizedString,
   type OfferingId,
 } from "@/lib/literature-club-data"
@@ -76,8 +78,8 @@ const STEPS: LocalizedString[] = [
     hi: "हमारे ऑनलाइन फ़ॉर्म के माध्यम से पंजीकरण करें।",
   },
   {
-    en: "Submit a 30-second audition video.",
-    hi: "30 सेकंड का ऑडिशन वीडियो भेजें।",
+    en: "Submit a 60-second audition video.",
+    hi: "60 सेकंड का ऑडिशन वीडियो भेजें।",
   },
   {
     en: "Get shortlisted by our selection team.",
@@ -134,10 +136,12 @@ export default function LiteratureClubClient({
   creators,
   videos,
   settings,
+  hasQrImage,
 }: {
   creators: Creator[]
   videos: ClubVideo[]
   settings: ClubSettings | null
+  hasQrImage: boolean
 }) {
   const [activeVideo, setActiveVideo] = useState<{ title: string; youtubeId: string } | null>(null)
   const [selectedOfferingIdx, setSelectedOfferingIdx] = useState<number | null>(null)
@@ -146,7 +150,7 @@ export default function LiteratureClubClient({
 
   const playlistId = extractPlaylistId(settings?.literatureClubPlaylistId)
   const whatsappUrl = settings?.literatureClubWhatsappUrl?.trim()
-  const formUrl = settings?.literatureClubFormUrl?.trim()
+  const formUrl = settings?.literatureClubFormUrl?.trim() || CLUB_REGISTRATION.formUrl
 
   const selectedOffering =
     selectedOfferingIdx !== null ? CLUB_OFFERINGS[selectedOfferingIdx] : null
@@ -191,7 +195,7 @@ export default function LiteratureClubClient({
       dir={isRtl ? "rtl" : "ltr"}
     >
       {/* ─── TOP BREADCRUMB ─── */}
-      <div className="max-w-[1200px] mx-auto px-4 sm:px-6 pt-6">
+      <div className="max-w-[1150px] mx-auto px-4 sm:px-6 pt-3">
         <Link
           href="/"
           className="inline-flex items-center gap-2 text-sm font-sans font-semibold text-[#3c2a1e]/80 dark:text-[#e6dfcd]/80 hover:text-[#3c2a1e] dark:hover:text-[#f0ebd9] transition-colors"
@@ -205,59 +209,48 @@ export default function LiteratureClubClient({
           SECTION 1: INTRODUCTION
          ══════════════════════════════════════════════════════════ */}
       <motion.section
-        className="max-w-[1150px] mx-auto px-4 sm:px-6 pt-6 pb-12"
+        className="max-w-[1150px] mx-auto px-4 sm:px-6 pt-2 pb-4"
         initial="hidden"
         animate="visible"
         variants={fadeInUp}
       >
-        <div className="relative overflow-hidden rounded-2xl border border-[#c5a059]/35 bg-gradient-to-br from-[#381c10] via-[#231108] to-[#140804] p-6 sm:p-10 md:p-12 shadow-2xl text-center">
-          <div className="absolute -left-12 -top-12 w-64 h-64 bg-amber-500/15 rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute -right-12 -bottom-12 w-64 h-64 bg-orange-600/15 rounded-full blur-3xl pointer-events-none" />
+        {/* Compact hero so the registration banner below is visible on first view */}
+        <div className="relative overflow-hidden rounded-2xl border border-[#c5a059]/35 bg-gradient-to-br from-[#381c10] via-[#231108] to-[#140804] px-5 py-4 sm:px-8 sm:py-5 shadow-2xl text-center">
+          <div className="absolute -left-12 -top-12 w-48 h-48 bg-amber-500/15 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute -right-12 -bottom-12 w-48 h-48 bg-orange-600/15 rounded-full blur-3xl pointer-events-none" />
 
-          <div className="relative z-10 flex flex-col items-center max-w-3xl mx-auto">
-            <div className="w-16 sm:w-20 mb-3">
+          <div className="relative z-10 flex flex-col items-center max-w-5xl mx-auto">
+            <div className="flex items-center justify-center gap-3 sm:gap-4 w-full">
+              <span className="hidden sm:block h-px flex-1 max-w-[110px] bg-gradient-to-r from-transparent to-[#d4af37]" />
               <Image
                 src="/vintage-mic.svg"
-                alt="RSUNKAHI Literature Club"
-                width={80}
-                height={100}
-                className="w-full h-auto drop-shadow-[0_4px_16px_rgba(245,158,11,0.45)]"
+                alt=""
+                width={36}
+                height={45}
+                className="w-7 sm:w-9 h-auto drop-shadow-[0_4px_12px_rgba(245,158,11,0.45)]"
                 priority
               />
+              <span className="font-serif font-bold text-[#f3ddb3] text-lg sm:text-2xl md:text-[1.7rem] whitespace-nowrap">
+                <span className="tracking-[0.12em]">RSUNKAHI</span>{" "}
+                <span className="italic text-amber-300">Literature Club</span>
+              </span>
+              <span className="hidden sm:block h-px flex-1 max-w-[110px] bg-gradient-to-l from-transparent to-[#d4af37]" />
             </div>
 
-            <span className="text-xs sm:text-sm font-serif font-bold tracking-[0.28em] text-[#f3ddb3] uppercase">
-              <BilingualText
-                en="RSUNKAHI Literature Club"
-                hi="RSUNKAHI लिटरेचर क्लब"
-              />
-            </span>
-
-            <h1 className="mt-3 text-2xl sm:text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-amber-100 via-amber-200 to-amber-400 leading-snug">
+            <h1 className="mt-2 text-xl sm:text-2xl md:text-[1.75rem] font-bold text-transparent bg-clip-text bg-gradient-to-r from-amber-100 via-amber-200 to-amber-400 leading-snug">
               <BilingualText
                 en="Every Voice Gets a Stage, Every Creation Gets Recognition."
                 hi="हर आवाज़ को मंच, हर रचना को पहचान।"
               />
             </h1>
 
-            <svg viewBox="0 0 200 14" className="w-44 h-3 my-4 text-[#d4af37]" fill="none">
-              <path
-                d="M5 7h60c14 0 22-4 35-4s21 4 35 4h60"
-                stroke="currentColor"
-                strokeWidth="1.2"
-                strokeLinecap="round"
-                opacity="0.85"
-              />
-              <circle cx="100" cy="7" r="2.5" fill="currentColor" />
-            </svg>
-
-            <p className="font-sans text-base sm:text-lg text-[#fff7ed]/95 leading-relaxed">
+            <p className="mt-2.5 font-sans text-sm sm:text-[15px] text-[#fff7ed]/90 leading-relaxed">
               <BilingualText
                 en="RSUNKAHI Literature Club is a digital literary initiative dedicated to discovering, encouraging and celebrating creative voices."
                 hi="RSUNKAHI लिटरेचर क्लब एक डिजिटल साहित्यिक पहल है, जो रचनात्मक आवाज़ों को खोजने, प्रोत्साहित करने और उन्हें उत्सव के रूप में मनाने के लिए समर्पित है।"
               />
             </p>
-            <p className="font-sans text-sm sm:text-base text-amber-100/80 leading-relaxed mt-3">
+            <p className="hidden [@media(min-width:640px)_and_(min-height:860px)]:block font-sans text-sm text-amber-100/75 leading-relaxed mt-1">
               <BilingualText
                 en="We bring together poets, shayars, writers and storytellers, offering them opportunities to present their original creations and connect with a wider audience."
                 hi="हम कवियों, शायरों, लेखकों और कहानीकारों को एक मंच पर लाते हैं, तथा उन्हें अपनी मौलिक रचनाएँ प्रस्तुत करने और व्यापक श्रोता व पाठक वर्ग से जुड़ने के अवसर प्रदान करते हैं।"
@@ -266,6 +259,9 @@ export default function LiteratureClubClient({
           </div>
         </div>
       </motion.section>
+
+      {/* ─── REGISTRATION BANNER (Google Form + QR) ─── */}
+      <LiteratureClubRegistration formUrl={formUrl} hasQrImage={hasQrImage} />
 
       {/* ══════════════════════════════════════════════════════════
           SECTION 2: WHAT WE OFFER (Hidden Details Revealed on Click)
@@ -936,6 +932,9 @@ export default function LiteratureClubClient({
             exit={{ opacity: 0 }}
             onClick={() => setActiveVideo(null)}
             className="fixed inset-0 z-[200] bg-black/80 backdrop-blur-sm flex items-center justify-center p-4"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="video-modal-title"
           >
             <motion.div
               initial={{ scale: 0.95, opacity: 0 }}
@@ -945,7 +944,9 @@ export default function LiteratureClubClient({
               className="w-full max-w-3xl rounded-2xl overflow-hidden bg-[#1f1a14] border border-amber-500/30 shadow-2xl"
             >
               <div className="flex items-center justify-between px-5 py-3 border-b border-amber-500/20 text-amber-100">
-                <h4 className="font-serif font-bold text-lg">{activeVideo.title}</h4>
+                <h4 id="video-modal-title" className="font-serif font-bold text-lg">
+                  {activeVideo.title}
+                </h4>
                 <button
                   type="button"
                   onClick={() => setActiveVideo(null)}

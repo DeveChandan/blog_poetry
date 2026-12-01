@@ -3,7 +3,7 @@ import { revalidatePath } from "next/cache"
 import { connectDB } from "@/lib/db"
 import { getSession } from "@/lib/session"
 import { ObjectId } from "mongodb"
-import { extractYouTubeId } from "@/lib/youtube"
+import { parseCreatorFields } from "@/lib/creator-fields"
 
 export const dynamic = "force-dynamic"
 
@@ -18,20 +18,20 @@ export async function PUT(
     }
 
     const { id } = await params
-    const updates = await request.json()
-    const { _id, createdAt, ...updateFields } = updates
-
-    if (updateFields.performanceUrl !== undefined) {
-      updateFields.youtubeId = extractYouTubeId(updateFields.performanceUrl || "")
+    if (!ObjectId.isValid(id)) {
+      return NextResponse.json({ error: "Creator not found" }, { status: 404 })
     }
-    if (updateFields.order !== undefined) {
-      updateFields.order = Number.parseInt(updateFields.order.toString(), 10) || 0
+
+    const body = await request.json().catch(() => null)
+    const { fields, error } = parseCreatorFields(body, { partial: true })
+    if (error) {
+      return NextResponse.json({ error }, { status: 400 })
     }
 
     const db = await connectDB()
     const result = await db.collection("creators").updateOne(
       { _id: new ObjectId(id) },
-      { $set: { ...updateFields, updatedAt: new Date() } }
+      { $set: { ...fields, updatedAt: new Date() } }
     )
 
     if (result.matchedCount === 0) {
@@ -58,6 +58,10 @@ export async function DELETE(
     }
 
     const { id } = await params
+    if (!ObjectId.isValid(id)) {
+      return NextResponse.json({ error: "Creator not found" }, { status: 404 })
+    }
+
     const db = await connectDB()
 
     const result = await db.collection("creators").deleteOne({ _id: new ObjectId(id) })

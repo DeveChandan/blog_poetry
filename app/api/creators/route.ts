@@ -2,7 +2,7 @@ import { type NextRequest, NextResponse } from "next/server"
 import { revalidatePath } from "next/cache"
 import { connectDB } from "@/lib/db"
 import { getSession } from "@/lib/session"
-import { extractYouTubeId } from "@/lib/youtube"
+import { parseCreatorFields } from "@/lib/creator-fields"
 
 export const dynamic = "force-dynamic"
 
@@ -34,28 +34,16 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 403 })
     }
 
-    const body = await request.json()
-    const { name, city, category, intro, photo, performanceUrl, order } = body
-
-    if (!name || !category) {
-      return NextResponse.json(
-        { error: "Name and literary category are required" },
-        { status: 400 }
-      )
+    const body = await request.json().catch(() => null)
+    const { fields, error } = parseCreatorFields(body, { partial: false })
+    if (error) {
+      return NextResponse.json({ error }, { status: 400 })
     }
 
     const db = await connectDB()
-    const youtubeId = extractYouTubeId(performanceUrl || "")
 
     const result = await db.collection("creators").insertOne({
-      name: name.trim(),
-      city: (city || "").trim(),
-      category: category.trim(),
-      intro: (intro || "").trim(),
-      photo: (photo || "").trim(),
-      performanceUrl: (performanceUrl || "").trim(),
-      youtubeId,
-      order: typeof order === "number" ? order : Number.parseInt(order || "0", 10) || 0,
+      ...fields,
       createdAt: new Date(),
       updatedAt: new Date(),
     })

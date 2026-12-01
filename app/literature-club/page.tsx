@@ -1,5 +1,8 @@
 import type { Metadata } from "next"
+import { existsSync } from "node:fs"
+import path from "node:path"
 import { connectDB } from "@/lib/db"
+import { CLUB_REGISTRATION } from "@/lib/literature-club-data"
 import LiteratureClubClient, {
   type Creator,
   type ClubVideo,
@@ -25,7 +28,7 @@ export default async function LiteratureClubPage() {
 
   try {
     const db = await connectDB()
-    const [rawCreators, rawClubVideos, rawAllVideos, rawSettings] = await Promise.all([
+    const [rawCreators, rawClubVideos, rawSettings] = await Promise.all([
       db
         .collection("creators")
         .find({})
@@ -40,25 +43,27 @@ export default async function LiteratureClubPage() {
         .toArray()
         .catch(() => []),
       db
-        .collection("videos")
-        .find({})
-        .sort({ createdAt: -1 })
-        .limit(6)
-        .toArray()
-        .catch(() => []),
-      db
         .collection("settings")
         .findOne({})
         .catch(() => null),
     ])
 
     creators = serialize<Creator[]>(rawCreators)
-    const selectedVideos = rawClubVideos.length > 0 ? rawClubVideos : rawAllVideos
-    videos = serialize<ClubVideo[]>(selectedVideos).filter((v) => Boolean(v.youtubeId))
+    // Only videos tagged with the club playlist belong under "Monthly Sessions".
+    videos = serialize<ClubVideo[]>(rawClubVideos).filter((v) => Boolean(v.youtubeId))
     settings = rawSettings ? serialize<ClubSettings>(rawSettings) : null
   } catch (error) {
     console.error("Failed to load Literature Club page data:", error)
   }
 
-  return <LiteratureClubClient creators={creators} videos={videos} settings={settings} />
+  const hasQrImage = existsSync(path.join(process.cwd(), "public", CLUB_REGISTRATION.qrImage))
+
+  return (
+    <LiteratureClubClient
+      creators={creators}
+      videos={videos}
+      settings={settings}
+      hasQrImage={hasQrImage}
+    />
+  )
 }

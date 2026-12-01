@@ -1,6 +1,31 @@
+# dependencies
 node_modules/
+
+# Next.js build output (generated on every dev/build run)
 .next/
-dist/
 out/
+dist/
+
+# TypeScript / Next.js generated files
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets — never commit; set these in the hosting dashboard instead
 .env
+.env.*
+!.env.example
+
+# local file uploads (production uploads go to Vercel Blob)
+public/uploads/
+
+# logs
 *.log
+
+# local editor / tool settings
+.claude/
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
